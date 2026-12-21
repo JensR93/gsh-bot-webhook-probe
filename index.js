@@ -1,5 +1,3 @@
-// Probe-Bot für die Live-Abnahme "Automatisch holen bei Git-Push" (Bot-Hosting 13).
-// Enthält keine Geheimnisse und verbindet sich mit keinem Dienst; schreibt nur seinen Stand ins Log.
-const STAND = 'stand-2';
-console.log(`[probe] gestartet mit ${STAND}`);
-setInterval(() => console.log(`[probe] lebt (${STAND})`), 60000);
+// Probe-Bot: Teststand mit absichtlichem Startfehler (wird sofort durch einen Folgecommit ersetzt).
+console.log('[probe] QA30 stand-3 kaputt');
+throw new Error('QA30 absichtlicher Startfehler');
